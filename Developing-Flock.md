@@ -24,7 +24,41 @@ The actual software uses a few components:
 
 The GUI communicates to the daemon using a unix socket file. So for example, if a user enables a twig, the GUI will tell the daemon to enable the twig. The daemon will then update its twig settings and rewrites the osqueryd config file to include this new twig, and finally restart the osqueryd service.
 
-# Filesystem locations
+# Tips for developing Flock Agent
+
+If your development computer itself is already running Flock Agent, it might be tricky to develop it.
+
+## How to totally stop Flock Agent on your computer
+
+If the GUI is open, go to the Settings tab and click "Quit Flock Agent". Then quit the daemon:
+
+- In macOS: `sudo launchctl unload /Library/LaunchDaemons/media.firstlook.flock-agentd.plist`
+- In Linux: `sudo systemctl stop flock-agent`
+
+If you're done developing and you want to start it again:
+
+- In macOS: `sudo launchctl load /Library/LaunchDaemons/media.firstlook.flock-agentd.plist`
+- In Linux: `sudo systemctl restart flock-agent`
+
+And open the Flock GUI app.
+
+## How to run a daemon and GUI from the source tree
+
+In a terminal, go to the `flock-agent` directory, and then (once you're sure Flock Agent is totally closed) start the daemon:
+
+- In macOS: `pipenv run sudo ./flock-agent -v --daemon`
+- In Linux: `sudo ./flock-agent -v --daemon`
+
+Then open a new tab and start the GUI:
+
+- In macOS: `pipenv run ./flock-agent -v`
+- In Linux: `./flock-agent -v`
+
+## Important files to be aware of
+
+If you want to test the onboarding screen, then the GUI settings file must have `first_run` set to `true` when you run the GUI. You can either edit the GUI settings file, or just delete it and the GUI will recreate it on first run.
+
+If you want your computer to normally be submitting twigs to your production server, but when you're developing it you want to submit twigs to a local development server instead, the relevant information is in the daemon settings file. Before switching to the development server, you may want to make a backup of your daemon settings file, and then restore it when you're done developing.
 
 In macOS, here are the relevant files:
 
