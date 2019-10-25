@@ -20,7 +20,7 @@ Gatekeeper is a macOS security feature designed to reduce the possibility of mal
 
 <a href="https://user-images.githubusercontent.com/56607624/67587710-6fe8fe80-f722-11e9-94fd-afc3e0a3cac7.png"><img src="https://user-images.githubusercontent.com/56607624/67587710-6fe8fe80-f722-11e9-94fd-afc3e0a3cac7.png" width="60%" align="middle" alt="GatekeeperHowTo04.png"></a>
 
-5. Click on the unlocked padlock icon on the bottom lefthand corner of the Security & Privacy window to prevent further changes, and finally exit out of the Security & Privacy window (by clicking the red circle on the topmost lefthand corner of the Security & Privacy window).
+5. Click on the unlocked padlock icon on the bottom lefthand corner of the Security & Privacy menu to prevent further changes, and finally exit out of the Security & Privacy menu (by clicking the red circle on the topmost lefthand corner of the Security & Privacy menu).
 
 <a href="https://user-images.githubusercontent.com/56607624/67587711-6fe8fe80-f722-11e9-84fd-735d1cc368dc.png"><img src="https://user-images.githubusercontent.com/56607624/67587711-6fe8fe80-f722-11e9-84fd-735d1cc368dc.png" width="60%" align="middle" alt="GatekeeperHowTo05.png"></a>
 
