@@ -16,7 +16,7 @@ FileVault is a macOS disk encryption program which helps safeguard your data fro
 
 <a href="https://user-images.githubusercontent.com/56607624/67432028-7c027e00-f5b3-11e9-99da-852273fa0b52.png"><img src="https://user-images.githubusercontent.com/56607624/67432028-7c027e00-f5b3-11e9-99da-852273fa0b52.png" width="60%" alt="FileVaultHowTo03.png"></a>
 
-4. Click on the locked padlock icon on the bottom lefthand corner of the Security & Privacy menu, enter your administrator username and password, and click `Unlock` to be able to make changes to your Security & Privacy settings.
+4. Click on the locked padlock icon (🔒) on the bottom lefthand corner of the Security & Privacy menu, enter your administrator username and password, and click `Unlock` to be able to make changes to your Security & Privacy settings.
 
 <a href="https://user-images.githubusercontent.com/56607624/67432029-7c027e00-f5b3-11e9-89f9-1bfad96d6bc9.png"><img src="https://user-images.githubusercontent.com/56607624/67432029-7c027e00-f5b3-11e9-89f9-1bfad96d6bc9.png" width="40%" align="middle" alt="FileVaultHowTo04a.png"></a> <a href="https://user-images.githubusercontent.com/56607624/67432030-7c027e00-f5b3-11e9-86be-9494d4cc4353.png"><img src="https://user-images.githubusercontent.com/56607624/67432030-7c027e00-f5b3-11e9-86be-9494d4cc4353.png" width="40%" align="middle" alt="FileVaultHowTo04b.png"></a>
 
