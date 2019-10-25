@@ -35,7 +35,7 @@ The macOS Application Firewall prevents unauthorized apps from accepting incomin
 
 <a href="https://user-images.githubusercontent.com/56607624/67600883-0af0d100-f741-11e9-9689-e0e19d6f7be6.png"><img src="https://user-images.githubusercontent.com/56607624/67600883-0af0d100-f741-11e9-9689-e0e19d6f7be6.png" width="60%" alt="FirewallHowTo07.png"></a>
 
-8. Click on the unlocked padlock icon on the bottom lefthand corner of the Security & Privacy window to prevent further changes, and finally exit out of the Security & Privacy window (by clicking the red circle on the topmost lefthand corner of the Security & Privacy window).
+8. Click on the unlocked padlock icon on the bottom lefthand corner of the Security & Privacy menu to prevent further changes, and finally exit out of the Security & Privacy menu (by clicking the red circle on the topmost lefthand corner of the Security & Privacy menu).
 
 <a href="https://user-images.githubusercontent.com/56607624/67600884-0af0d100-f741-11e9-9fe0-c5fcae882bab.png"><img src="https://user-images.githubusercontent.com/56607624/67600884-0af0d100-f741-11e9-9fe0-c5fcae882bab.png" width="60%" alt="FirewallHowTo08.png"></a>
 
