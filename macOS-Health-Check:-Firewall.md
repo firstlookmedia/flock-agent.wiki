@@ -29,9 +29,9 @@ The macOS Application Firewall prevents unauthorized apps from accepting incomin
 <a href="https://user-images.githubusercontent.com/56607624/67600882-0af0d100-f741-11e9-970b-831366242406.png"><img src="https://user-images.githubusercontent.com/56607624/67600882-0af0d100-f741-11e9-970b-831366242406.png" width="60%" alt="FirewallHowTo06.png"></a>
 
 7. From the Firewall Options menu screen, make sure the following three options are all checked, and then click `OK`:
-1. `Automatically allow built-in software to receive incoming connections`
-1. `Automatically allow downloaded signed software to receive incoming connections`
-1. `Enable stealth mode`
+* `Automatically allow built-in software to receive incoming connections`
+* `Automatically allow downloaded signed software to receive incoming connections`
+* `Enable stealth mode`
 
 <a href="https://user-images.githubusercontent.com/56607624/67600883-0af0d100-f741-11e9-9689-e0e19d6f7be6.png"><img src="https://user-images.githubusercontent.com/56607624/67600883-0af0d100-f741-11e9-9689-e0e19d6f7be6.png" width="60%" alt="FirewallHowTo07.png"></a>
 
