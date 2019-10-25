@@ -24,11 +24,11 @@ FileVault is a macOS disk encryption program which helps safeguard your data fro
 
 <a href="https://user-images.githubusercontent.com/56607624/67432031-7c027e00-f5b3-11e9-9478-79fb201c6c69.png"><img src="https://user-images.githubusercontent.com/56607624/67432031-7c027e00-f5b3-11e9-9478-79fb201c6c69.png" width="60%" alt="FileVaultHowTo05.png"></a>
 
-6. On the iCloud dialogue window, select the `Create a recovery key and do not use my iCloud account` option and click `Continue`. 
+6. On the iCloud dialogue menu, select the `Create a recovery key and do not use my iCloud account` option and click `Continue`. 
 
 <a href="https://user-images.githubusercontent.com/56607624/67432032-7c027e00-f5b3-11e9-985c-f43b348ac12e.png"><img src="https://user-images.githubusercontent.com/56607624/67432032-7c027e00-f5b3-11e9-985c-f43b348ac12e.png" width="60%" alt="FileVaultHowTo06.png"></a>
 
-7. On the recovery key dialogue window, copy your recovery key into a new 1Password entry (calling it something memorable like 'FileVault Recovery Key') and click `Continue`.
+7. On the recovery key dialogue menu, copy your recovery key into a new 1Password entry (calling it something memorable like 'FileVault Recovery Key') and click `Continue`.
 
 <a href="https://user-images.githubusercontent.com/56607624/67432033-7c9b1480-f5b3-11e9-9848-feff331b1778.png"><img src="https://user-images.githubusercontent.com/56607624/67432033-7c9b1480-f5b3-11e9-9848-feff331b1778.png" width="60%" alt="FileVaultHowTo07.png"></a>
 
@@ -36,7 +36,7 @@ FileVault is a macOS disk encryption program which helps safeguard your data fro
 
 <a href="https://user-images.githubusercontent.com/56607624/67432034-7c9b1480-f5b3-11e9-9e83-06b6c4258159.png"><img src="https://user-images.githubusercontent.com/56607624/67432034-7c9b1480-f5b3-11e9-9e83-06b6c4258159.png" width="60%" alt="FileVaultHowTo08.png"></a>
 
-9. Once encryption has finished, click on the unlocked padlock icon on the bottom lefthand corner of the Security & Privacy window to prevent further changes, and finally exit out of the Security & Privacy window (by clicking the red circle on the topmost lefthand corner of the Security & Privacy window).
+9. Once encryption has finished, click on the unlocked padlock icon on the bottom lefthand corner of the Security & Privacy menu to prevent further changes, and finally exit out of the Security & Privacy menu (by clicking the red circle on the topmost lefthand corner of the Security & Privacy menu).
 
 <a href="https://user-images.githubusercontent.com/56607624/67432035-7c9b1480-f5b3-11e9-9e3c-3f5e74fc45ae.png"><img src="https://user-images.githubusercontent.com/56607624/67432035-7c9b1480-f5b3-11e9-9e3c-3f5e74fc45ae.png" width="60%" alt="FileVaultHowTo09.png"></a>
 
