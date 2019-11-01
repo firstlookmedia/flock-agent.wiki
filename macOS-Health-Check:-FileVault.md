@@ -28,7 +28,7 @@ FileVault is a macOS disk encryption program which helps safeguard your data fro
 
 <a href="https://user-images.githubusercontent.com/56607624/67432032-7c027e00-f5b3-11e9-985c-f43b348ac12e.png"><img src="https://user-images.githubusercontent.com/56607624/67432032-7c027e00-f5b3-11e9-985c-f43b348ac12e.png" width="60%" alt="FileVaultHowTo06.png"></a>
 
-7. On the recovery key dialogue menu, copy your recovery key into a new 1Password entry (calling it something memorable like 'FileVault Recovery Key') and click `Continue`.
+7. On the recovery key dialogue menu, copy your recovery key some place safe like a password manager, and click `Continue`.
 
 <a href="https://user-images.githubusercontent.com/56607624/67432033-7c9b1480-f5b3-11e9-9848-feff331b1778.png"><img src="https://user-images.githubusercontent.com/56607624/67432033-7c9b1480-f5b3-11e9-9848-feff331b1778.png" width="60%" alt="FileVaultHowTo07.png"></a>
 
