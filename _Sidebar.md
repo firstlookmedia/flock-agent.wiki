@@ -11,3 +11,4 @@
 
 ### Contributing
 ####  [Collaborate on Flock Development](https://github.com/firstlookmedia/flock-agent/wiki/Collaborate-on-Flock-Development)
+####  [Development Notes](https://github.com/firstlookmedia/flock-agent/wiki/Development-Notes)
