@@ -1,5 +1,8 @@
 ### [Home](https://github.com/firstlookmedia/flock-agent/wiki)
 
+### Getting Started
+#### [Installing Flock Agent](https://github.com/firstlookmedia/flock-agent/wiki/Installing-Flock-Agent)
+
 ### macOS Health Check
 #### [Enable FileVault](https://github.com/firstlookmedia/flock-agent/wiki/macOS-Health-Check:-FileVault)
 #### [Enable Firewall](https://github.com/firstlookmedia/flock-agent/wiki/macOS-Health-Check:-Firewall)
