@@ -54,7 +54,7 @@ sudo apt install -y flock-agent
 
 ### Fedora
 
-We only have repositories for Fedora 30. Install using this script:
+We have repositories for Fedora 30 and 31. Install using this script:
 
 ```
 curl -s https://packagecloud.io/install/repositories/firstlookmedia/code/script.rpm.sh | sudo bash
