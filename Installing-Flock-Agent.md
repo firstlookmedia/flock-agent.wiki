@@ -54,13 +54,17 @@ sudo apt install -y flock-agent
 
 ### Fedora
 
-We have repositories for Fedora 30 and 31. Install using this script:
+We have repositories for Fedora 30 and 31. Add this repository following [these instructions](https://packagecloud.io/firstlookmedia/code/install#manual-rpm), or by running this script:
 
 ```
 curl -s https://packagecloud.io/install/repositories/firstlookmedia/code/script.rpm.sh | sudo bash
 ```
 
-Or check the [manual instructions](https://packagecloud.io/firstlookmedia/code/install#manual-rpm).
+Install GPG Sync:
+
+```
+sudo dnf install -y flock-agent
+```
 
 ### Build from source
 
